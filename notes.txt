@@ -1,2 +1,4 @@
 Practical 4
 Line added by member 3
+
+GitHub is a cloud-based software development platform built on Git for hosting repositories, tracking code changes, collaborating with teams, and automating builds. You can jump straight into the GitHub homepage to sign in, create an account, or browse public projects.
